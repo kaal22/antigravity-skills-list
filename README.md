@@ -1,4 +1,4 @@
-# Antigravity Skills
+# Antigravity Skills Directory
 
 A large open directory exploring thousands of real-world skills across technology, science, engineering, creativity, survival, business, and personal development.
 
@@ -10,7 +10,7 @@ https://antigravityskills.directory
 
 ## Overview
 
-Antigravity Skills is a project focused on **skill discovery**.
+Antigravity Skills Directory is a project focused on **skill discovery**.
 
 There are thousands of skills in the world, but most people only encounter a small fraction of them. The goal of this project is to make skills easier to explore, discover, and understand.
 
@@ -76,7 +76,7 @@ Some potential ideas for expanding the project include:
 
 ## Repository purpose
 
-This GitHub repository acts as the public home for the Antigravity Skills project and links to the live searchable directory.
+This GitHub repository acts as the public home for the Antigravity Skills Directory project and links to the live searchable directory.
 
 **Repository:** [github.com/kaal22/antigravity-skills-list](https://github.com/kaal22/antigravity-skills-list)
 

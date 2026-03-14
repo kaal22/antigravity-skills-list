@@ -1,6 +1,6 @@
 # Skill Categories
 
-The Antigravity Skills directory covers a wide range of domains.
+The Antigravity Skills Directory covers a wide range of domains.
 
 Some major areas include:
 
